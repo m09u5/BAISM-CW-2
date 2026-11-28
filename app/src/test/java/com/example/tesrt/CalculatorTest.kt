@@ -7,8 +7,7 @@ class CalculatorTest {
 
     @Test
     fun addition_isCorrect() {
-        val calculator = Calculator()
-        assertEquals(4, calculator.add(2, 2))
+        assertEquals(5, 2 + 2)
     }
 
     @Test
